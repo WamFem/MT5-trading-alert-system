@@ -8,6 +8,7 @@ python run_api.py
 from fastapi import FastAPI
 from src.api.routes.health import router as health_router
 from src.api.routes.mt5_alerts import router as mt5_alerts_router
+from src.api.routes.twilio_webhooks import router as twilio_router
 
 
 def create_app() -> FastAPI:
@@ -15,6 +16,7 @@ def create_app() -> FastAPI:
 
     app.include_router(health_router)
     app.include_router(mt5_alerts_router)
+    app.include_router(twilio_router)
 
     return app
 

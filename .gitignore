@@ -43,3 +43,7 @@ dist/
 # =========================
 .tmp/
 temp/
+
+# RubberDuck indexer config (contains auth token)
+.rubberduck/
+.cursor/

@@ -28,6 +28,8 @@ class Settings(BaseSettings):
 
     twilio_from_voice: str = ""
     alert_call_recipients: str = ""
+    alert_call_recipients: str = ""
+    call_escalation_delay_seconds: int = 20
     public_base_url: str = ""
 
     model_config = SettingsConfigDict(

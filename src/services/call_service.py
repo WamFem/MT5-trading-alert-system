@@ -30,6 +30,10 @@ class VoiceCallService:
 
         message = self._build_call_message(event)
         return self.provider.make_call(recipients[0], message)
+        
+    def call_number(self, event: MT5AlertEvent, phone_number: str) -> dict:
+        message = self._build_call_message(event)
+        return self.provider.make_call(phone_number, message)
 
     def _get_recipients(self) -> list[str]:
         return [
